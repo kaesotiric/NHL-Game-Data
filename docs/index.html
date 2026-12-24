@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rinkside • NHL archive</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <aside>
+        <div class="brand">◒ Rinkside</div>
+        <nav id="menu" aria-label="Reports"></nav>
+        <div class="source">NHL GAME DATA<br><strong>2000 — 2020</strong></div>
+    </aside>
+    <main>
+        <header>
+            <span>NHL ARCHIVE &nbsp; / &nbsp; <b>LIVE SQL</b></span>
+            <button id="download" disabled>↓ Export CSV</button>
+        </header>
+        <h1 id="title">Rinkside</h1>
+        <p id="description"></p>
+
+        <form id="filters">
+            <label>Season<select id="season"></select></label>
+            <label>Minimum games<input id="minimumGames" type="number" min="1" max="2000" value="100" required></label>
+            <label>Top results<input id="limit" type="number" min="1" max="100" value="10" required></label>
+            <label>First team<select id="teamA"></select></label>
+            <label>Second team<select id="teamB"></select></label>
+            <label>First or last name<input id="name" value="Crosby" required></label>
+            <label>Minimum goal difference<input id="goalDifference" type="number" min="1" max="20" value="3" required></label>
+            <button id="run" disabled>Run query</button>
+        </form>
+
+        <details>
+            <summary>View SQL</summary>
+            <pre id="sql"></pre>
+            <p id="parameters"></p>
+        </details>
+        <p id="message" role="status">Loading the database (33 MB)… If opened as a file, follow the local server instructions in README.md.</p>
+        <section id="results" hidden>
+            <div id="feature"></div>
+            <article>
+                <div class="line">
+                    <h2>Results <small id="count"></small></h2>
+                    <input id="search" type="search" placeholder="Filter results…" aria-label="Filter results">
+                </div>
+                <div class="scroll">
+                    <table>
+                        <thead id="head"></thead>
+                        <tbody id="body"></tbody>
+                    </table>
+                </div>
+                <div class="line">
+                    <span id="status"></span>
+                    <div>
+                        <button id="prev">‹ Previous</button>
+                        <button id="next">Next ›</button>
+                    </div>
+                </div>
+            </article>
+        </section>
+        <footer>
+            Source · <a href="https://www.kaggle.com/datasets/martinellis/nhl-game-data">NHL Game Data</a> by Martin Ellis
+            · COMP 3380 Group 3 · Independent historical project
+        </footer>
+    </main>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
