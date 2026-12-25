@@ -1,0 +1,400 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="52.0 -10.0 2083.0 1590.0" width="2083.0" height="1590.0" font-family="Liberation Sans, Arial, sans-serif" fill="#1f2933"><title>NHL Game Data • Group 3 ER/EER model</title><rect x="52.0" y="-10.0" width="2083.0" height="1590.0" fill="white"/>
+<polyline points="1052.43,468.95 1150.10,225.00" stroke="#1f2933" stroke-width="5" fill="none"/>
+<polyline points="1052.43,468.95 1150.10,225.00" stroke="white" stroke-width="3" fill="none"/>
+<polyline points="1052.43,468.95 1150.10,225.00" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<polygon points="1150.1,225.0 1140.9980186561158,234.28191443698896 1150.2816210208073,237.99873123827095"/>
+<polyline points="1051.73,531.45 1150.00,795.00" stroke="#1f2933" stroke-width="5" fill="none"/>
+<polyline points="1051.73,531.45 1150.00,795.00" stroke="white" stroke-width="3" fill="none"/>
+<polyline points="1181.34,462.75 1189.88,225.00" stroke="#1f2933" stroke-width="5" fill="none"/>
+<polyline points="1181.34,462.75 1189.88,225.00" stroke="white" stroke-width="3" fill="none"/>
+<polyline points="1181.34,462.75 1189.88,225.00" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<polygon points="1189.88,225.0 1184.4523745028073,236.81274233453956 1194.4459268992828,237.17178341700202"/>
+<polyline points="1181.26,537.29 1190.00,795.00" stroke="#1f2933" stroke-width="5" fill="none"/>
+<polyline points="1181.26,537.29 1190.00,795.00" stroke="white" stroke-width="3" fill="none"/>
+<polyline points="1314.99,467.59 1240.06,225.00" stroke="#1f2933" stroke-width="5" fill="none"/>
+<polyline points="1314.99,467.59 1240.06,225.00" stroke="white" stroke-width="3" fill="none"/>
+<polyline points="1315.10,532.47 1235.00,795.00" stroke="#1f2933" stroke-width="5" fill="none"/>
+<polyline points="1315.10,532.47 1235.00,795.00" stroke="white" stroke-width="3" fill="none"/>
+<polyline points="788.31,266.47 575.00,254.29" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<polyline points="894.77,257.02 1050.00,212.00" stroke="#1f2933" stroke-width="5" fill="none"/>
+<polyline points="894.77,257.02 1050.00,212.00" stroke="white" stroke-width="3" fill="none"/>
+<polyline points="894.77,257.02 1050.00,212.00" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<polygon points="1050.0,212.0 1037.0822280834261,210.54014770905633 1039.8674725858843,220.14443909684366"/>
+<polyline points="864.07,300.14 1095.00,795.00" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<polyline points="622.47,767.39 400.43,585.00" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<polyline points="664.85,760.30 810.00,470.00 1070.02,225.00" stroke="#1f2933" stroke-width="5" fill="none"/>
+<polyline points="664.85,760.30 810.00,470.00 1070.02,225.00" stroke="white" stroke-width="3" fill="none"/>
+<polyline points="664.85,760.30 810.00,470.00 1070.02,225.00" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<polygon points="1070.02,225.0 1057.8573503692355,229.59020195190388 1064.7150824151922,236.86835495839236"/>
+<polyline points="711.59,793.58 1080.00,815.00" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<polyline points="809.65,641.66 685.00,585.00" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<polyline points="867.59,630.57 1110.06,225.00" stroke="#1f2933" stroke-width="5" fill="none"/>
+<polyline points="867.59,630.57 1110.06,225.00" stroke="white" stroke-width="3" fill="none"/>
+<polyline points="867.59,630.57 1110.06,225.00" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<polygon points="1110.06,225.0 1099.6108735457967,232.73406467157267 1108.1939746304054,237.86537793148844"/>
+<polyline points="888.49,679.25 1120.00,795.00" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<polyline points="1548.00,760.00 1675.00,760.00" stroke="#1f2933" stroke-width="5" fill="none"/>
+<polyline points="1548.00,760.00 1675.00,760.00" stroke="white" stroke-width="3" fill="none"/>
+<polyline points="1432.43,771.42 1280.00,808.00" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<polygon points="1280.0,808.0 1292.835512386143,810.0614610801987 1290.5017828613895,800.3375880603936"/>
+<polyline points="1578.00,1050.00 1715.00,1050.00" stroke="#1f2933" stroke-width="5" fill="none"/>
+<polyline points="1578.00,1050.00 1715.00,1050.00" stroke="white" stroke-width="3" fill="none"/>
+<polyline points="1482.77,1027.22 1265.00,845.00" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<polygon points="1265.0,845.0 1270.994628495464,856.5353556165977 1277.411854822201,848.8659875675706"/>
+<polyline points="1449.93,1245.69 1626.36,1315.00" stroke="#1f2933" stroke-width="5" fill="none"/>
+<polyline points="1449.93,1245.69 1626.36,1315.00" stroke="white" stroke-width="3" fill="none"/>
+<polyline points="1396.23,1199.70 1235.00,845.00" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+<polyline points="1046.76,88.97 1150.00,175.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1144.44,64.97 1173.42,175.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1252.08,64.85 1193.33,175.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1347.96,98.60 1221.41,175.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1374.51,155.52 1289.32,175.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="996.89,153.16 1082.27,175.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1185.23,1105.00 1180.46,845.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="342.16,173.00 448.75,225.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="408.84,99.59 484.85,225.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="332.54,43.78 379.38,72.40" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="429.68,44.69 410.61,70.60" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="572.56,104.87 512.50,225.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="561.21,44.91 573.79,75.09" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="666.91,58.71 613.64,77.89" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="671.10,148.83 542.28,225.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="680.42,200.79 575.00,229.55" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="342.53,221.74 425.00,236.54" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="360.57,264.72 425.00,257.92" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="351.89,313.48 441.67,275.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="361.75,370.41 471.30,275.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="653.38,385.34 528.33,275.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="967.78,849.95 1080.00,834.11" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="957.82,909.76 1118.12,845.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1012.17,1019.53 1158.97,845.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1365.88,836.42 1280.00,828.84" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1255.05,1146.03 1185.76,845.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1455.09,931.66 1241.59,845.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1798.92,694.77 1768.75,735.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1630.88,817.31 1698.04,785.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1724.73,840.02 1742.11,785.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1833.34,811.35 1790.58,785.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1923.56,1020.32 1865.00,1033.33" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1925.42,1087.62 1865.00,1070.83" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1806.25,1125.01 1795.42,1075.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1837.57,1325.95 1765.00,1332.86" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1510.68,1183.53 1447.24,1212.81" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="500.00,392.00 500.00,275.00" stroke="#1f2933" stroke-width="5" fill="none"/>
+<polyline points="500.00,392.00 500.00,275.00" stroke="white" stroke-width="3" fill="none"/>
+<polyline points="488.21,423.60 391.67,535.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="511.79,423.60 608.33,535.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="972.08,971.13 1145.61,845.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1055.24,1075.19 1167.78,845.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1114.20,1128.02 1174.66,845.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1532.07,403.08 1362.00,482.68" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="345.14,746.45 595.84,782.26" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="419.46,946.45 619.29,810.84" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="640.54,1055.00 648.67,827.26" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="879.26,1255.00 851.83,697.11" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1051.98,1405.77 898.21,1284.38" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="770.41,1425.25 869.55,1284.80" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="809.12,719.31 830.39,688.45" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1375.43,548.48 1350.00,524.03" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1402.00,500.00 1393.00,500.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1353.26,589.05 1335.24,532.28" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1464.51,539.75 1370.04,512.83" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1496.91,216.86 1554.56,375.07" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1585.43,205.98 1562.07,375.01" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1666.63,242.36 1570.64,375.26" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1701.06,278.94 1578.07,375.77" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1702.19,354.09 1601.12,379.61" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1682.27,385.70 1616.50,388.01" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1690.31,412.55 1607.63,398.24" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1709.21,476.50 1583.56,403.66" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1684.48,518.52 1574.08,404.54" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1633.93,557.15 1566.59,404.90" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="299.56,855.00 299.94,755.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="219.53,811.34 283.97,754.21" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="217.24,712.64 266.40,728.89" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="260.48,631.98 294.54,725.09" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="465.98,1074.35 408.07,974.74" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="375.25,1092.03 396.75,974.97" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="306.34,1049.29 384.67,974.22" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="306.66,979.51 360.54,968.19" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="327.53,954.74 354.15,956.69" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="429.39,1132.01 402.10,974.98" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="770.00,1070.00 676.00,1070.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="773.19,1107.59 669.81,1078.41" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="761.88,1146.18 659.97,1082.48" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="724.47,1195.14 649.75,1084.44" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="581.64,1212.06 633.93,1084.78" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="658.95,1253.00 641.55,1084.99" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="532.45,1173.60 625.71,1083.77" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="565.12,1054.07 607.94,1063.18" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="561.33,1012.71 622.12,1056.98" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="931.50,1226.40 897.07,1255.54" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="926.09,1350.34 888.53,1284.87" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="956.01,1259.10 934.59,1262.17" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="957.79,1285.92 928.21,1279.87" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1125.64,1449.77 1095.16,1433.46" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1101.75,1485.12 1077.25,1434.88" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1027.11,1525.05 1063.91,1434.91" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="1135.00,1420.00 1127.00,1420.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="796.03,1502.35 768.57,1454.83" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="698.46,1471.80 734.14,1453.37" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="684.72,1412.02 727.06,1427.76" stroke="#1f2933" stroke-width="1" fill="none"/>
+<polyline points="693.00,1440.00 703.00,1440.00" stroke="#1f2933" stroke-width="1" fill="none"/>
+<rect x="1050.0" y="175.0" width="260.0" height="50.0" stroke="#1f2933" stroke-width="1.8" fill="#e8f0fb" />
+<text x="1180.0" y="205.1" font-weight="700" font-size="15.0" text-anchor="middle" transform="rotate(0 1180.0 200.0)">Team</text>
+<rect x="425.0" y="225.0" width="150.0" height="50.0" stroke="#1f2933" stroke-width="1.8" fill="#e8f0fb" />
+<text x="500.0" y="255.1" font-weight="700" font-size="15.0" text-anchor="middle" transform="rotate(0 500.0 250.0)">Player</text>
+<rect x="295.0" y="535.0" width="150.0" height="50.0" stroke="#1f2933" stroke-width="1.8" fill="#e8f0fb" />
+<text x="370.0" y="565.1" font-weight="700" font-size="15.0" text-anchor="middle" transform="rotate(0 370.0 560.0)">Skater</text>
+<rect x="555.0" y="535.0" width="150.0" height="50.0" stroke="#1f2933" stroke-width="1.8" fill="#e8f0fb" />
+<text x="630.0" y="565.1" font-weight="700" font-size="15.0" text-anchor="middle" transform="rotate(0 630.0 560.0)">Goalie</text>
+<rect x="1080.0" y="795.0" width="200.0" height="50.0" stroke="#1f2933" stroke-width="1.8" fill="#e8f0fb" />
+<text x="1180.0" y="825.1" font-weight="700" font-size="15.0" text-anchor="middle" transform="rotate(0 1180.0 820.0)">Game</text>
+<rect x="1675.0" y="735.0" width="150.0" height="50.0" stroke="#1f2933" stroke-width="1.8" fill="#e8f0fb" />
+<rect x="1679.0" y="739.0" width="142.0" height="42.0" stroke="#1f2933" stroke-width="1.8" fill="#e8f0fb" />
+<text x="1750.0" y="765.1" font-weight="700" font-size="15.0" text-anchor="middle" transform="rotate(0 1750.0 760.0)">Goal</text>
+<rect x="1715.0" y="1025.0" width="150.0" height="50.0" stroke="#1f2933" stroke-width="1.8" fill="#e8f0fb" />
+<rect x="1719.0" y="1029.0" width="142.0" height="42.0" stroke="#1f2933" stroke-width="1.8" fill="#e8f0fb" />
+<text x="1790.0" y="1055.1" font-weight="700" font-size="15.0" text-anchor="middle" transform="rotate(0 1790.0 1050.0)">Penalty</text>
+<rect x="1615.0" y="1315.0" width="150.0" height="50.0" stroke="#1f2933" stroke-width="1.8" fill="#e8f0fb" />
+<text x="1690.0" y="1345.1" font-weight="700" font-size="15.0" text-anchor="middle" transform="rotate(0 1690.0 1340.0)">Official</text>
+<polygon points="972.0,500.0 1040.0,462.0 1108.0,500.0 1040.0,538.0" stroke="#1f2933" stroke-width="1.8" fill="#fff4e0" />
+<text x="1040.0" y="504.08" font-weight="700" font-size="12.0" text-anchor="middle" transform="rotate(0 1040.0 500.0)">Home</text>
+<polygon points="1112.0,500.0 1180.0,462.0 1248.0,500.0 1180.0,538.0" stroke="#1f2933" stroke-width="1.8" fill="#fff4e0" />
+<text x="1180.0" y="504.08" font-weight="700" font-size="12.0" text-anchor="middle" transform="rotate(0 1180.0 500.0)">Away</text>
+<polygon points="1257.0,500.0 1325.0,462.0 1393.0,500.0 1325.0,538.0" stroke="#1f2933" stroke-width="1.8" fill="#fff4e0" />
+<text x="1325.0" y="504.08" font-weight="700" font-size="12.0" text-anchor="middle" transform="rotate(0 1325.0 500.0)">PlaysIn</text>
+<polygon points="782.0,270.0 850.0,232.0 918.0,270.0 850.0,308.0" stroke="#1f2933" stroke-width="1.8" fill="#fff4e0" />
+<text x="850.0" y="274.08" font-weight="700" font-size="12.0" text-anchor="middle" transform="rotate(0 850.0 270.0)">Scratched</text>
+<polygon points="582.0,790.0 650.0,752.0 718.0,790.0 650.0,828.0" stroke="#1f2933" stroke-width="1.8" fill="#fff4e0" />
+<text x="650.0" y="794.08" font-weight="700" font-size="12.0" text-anchor="middle" transform="rotate(0 650.0 790.0)">SkatedIn</text>
+<polygon points="772.0,660.0 850.0,622.0 928.0,660.0 850.0,698.0" stroke="#1f2933" stroke-width="1.8" fill="#fff4e0" />
+<text x="850.0" y="664.08" font-weight="700" font-size="12.0" text-anchor="middle" transform="rotate(0 850.0 660.0)">GoaltendedIn</text>
+<polygon points="1412.0,760.0 1480.0,722.0 1548.0,760.0 1480.0,798.0" stroke="#1f2933" stroke-width="1.8" fill="#fff4e0" />
+<polygon points="1420.0,760.0 1480.0,726.0 1540.0,760.0 1480.0,794.0" stroke="#1f2933" stroke-width="1.8" fill="#fff4e0" />
+<text x="1480.0" y="764.08" font-weight="700" font-size="12.0" text-anchor="middle" transform="rotate(0 1480.0 760.0)">ScoredIn</text>
+<polygon points="1442.0,1050.0 1510.0,1012.0 1578.0,1050.0 1510.0,1088.0" stroke="#1f2933" stroke-width="1.8" fill="#fff4e0" />
+<polygon points="1450.0,1050.0 1510.0,1016.0 1570.0,1050.0 1510.0,1084.0" stroke="#1f2933" stroke-width="1.8" fill="#fff4e0" />
+<text x="1510.0" y="1054.08" font-weight="700" font-size="12.0" text-anchor="middle" transform="rotate(0 1510.0 1050.0)">TakenIn</text>
+<polygon points="1342.0,1230.0 1410.0,1192.0 1478.0,1230.0 1410.0,1268.0" stroke="#1f2933" stroke-width="1.8" fill="#fff4e0" />
+<text x="1410.0" y="1234.08" font-weight="700" font-size="12.0" text-anchor="middle" transform="rotate(0 1410.0 1230.0)">Officiates</text>
+<ellipse cx="1030.0" cy="75.0" rx="46.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1030.0" y="79.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1030.0 75.0)">team_id</text>
+<path d="M1009.168,81.24h41.664" stroke="#1f2933" stroke-dasharray="none"/>
+<ellipse cx="1140.5" cy="50.0" rx="64.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1140.5" y="54.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1140.5 50.0)">franchise_id</text>
+<ellipse cx="1260.0" cy="50.0" rx="57.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1260.0" y="54.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1260.0 50.0)">short_name</text>
+<ellipse cx="1370.5" cy="85.0" rx="53.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1370.5" y="89.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1370.5 85.0)">team_name</text>
+<ellipse cx="1420.5" cy="145.0" rx="64.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1420.5" y="149.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1420.5 145.0)">abbreviation</text>
+<ellipse cx="965.0" cy="145.0" rx="38.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="965.0" y="149.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 965.0 145.0)">link</text>
+<ellipse cx="1185.5" cy="1120.0" rx="38.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1185.5" y="1124.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1185.5 1120.0)">tz_id</text>
+<ellipse cx="315.5" cy="160.0" rx="53.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="315.5" y="164.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 315.5 160.0)">player_id</text>
+<path d="M288.716,166.24h53.568" stroke="#1f2933" stroke-dasharray="none"/>
+<ellipse cx="400.0" cy="85.0" rx="38.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="400.0" y="89.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 400.0 85.0)">name</text>
+<ellipse cx="310.0" cy="30.0" rx="57.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="310.0" y="34.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 310.0 30.0)">first_name</text>
+<ellipse cx="440.5" cy="30.0" rx="53.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="440.5" y="34.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 440.5 30.0)">last_name</text>
+<ellipse cx="580.0" cy="90.0" rx="57.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="580.0" y="94.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 580.0 90.0)">birthplace</text>
+<ellipse cx="555.0" cy="30.0" rx="57.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="555.0" y="34.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 555.0 30.0)">birth_city</text>
+<ellipse cx="705.0" cy="45.0" rx="94.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="705.0" y="49.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 705.0 45.0)">birth_state_province</text>
+<ellipse cx="694.5" cy="135.0" rx="60.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="694.5" y="139.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 694.5 135.0)">nationality</text>
+<ellipse cx="720.0" cy="190.0" rx="57.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="720.0" y="194.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 720.0 190.0)">birth_date</text>
+<ellipse cx="305.0" cy="215.0" rx="42.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="305.0" y="219.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 305.0 215.0)">weight</text>
+<ellipse cx="310.5" cy="270.0" rx="53.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="310.5" y="274.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 310.5 270.0)">height_cm</text>
+<ellipse cx="325.0" cy="325.0" rx="42.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" stroke-dasharray="4 3"/>
+<text x="325.0" y="329.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 325.0 325.0)">height</text>
+<ellipse cx="345.0" cy="385.0" rx="72.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="345.0" y="389.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 345.0 385.0)">shoots_catches</text>
+<ellipse cx="670.0" cy="400.0" rx="79.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="670.0" y="404.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 670.0 400.0)">primary_position</text>
+<ellipse cx="932.0" cy="855.0" rx="38.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="932.0" y="859.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 932.0 855.0)">type</text>
+<ellipse cx="930.0" cy="921.0" rx="42.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="930.0" y="925.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 930.0 921.0)">season</text>
+<ellipse cx="1000.0" cy="1034.0" rx="46.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1000.0" y="1038.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1000.0 1034.0)">game_id</text>
+<path d="M979.168,1040.24h41.664" stroke="#1f2933" stroke-dasharray="none"/>
+<ellipse cx="1429.0" cy="842.0" rx="68.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1429.0" y="846.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1429.0 842.0)">date_time_gmt</text>
+<ellipse cx="1258.5" cy="1161.0" rx="53.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1258.5" y="1165.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1258.5 1161.0)">tz_offset</text>
+<ellipse cx="1485.5" cy="944.0" rx="53.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1485.5" y="948.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1485.5 944.0)">tz_abbrev</text>
+<ellipse cx="1810.0" cy="680.0" rx="64.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1810.0" y="684.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1810.0 680.0)">event_number</text>
+<path d="M1774.288,686.24h71.424" stroke="#1f2933" stroke-dasharray="4 2"/>
+<ellipse cx="1604.5" cy="830.0" rx="49.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1604.5" y="834.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1604.5 830.0)">strength</text>
+<ellipse cx="1720.0" cy="855.0" rx="83.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1720.0" y="859.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1720.0 855.0)">game_winning_goal</text>
+<ellipse cx="1855.5" cy="825.0" rx="53.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1855.5" y="829.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1855.5 825.0)">empty_net</text>
+<ellipse cx="1970.0" cy="1010.0" rx="64.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1970.0" y="1014.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1970.0 1010.0)">event_number</text>
+<path d="M1934.288,1016.24h71.424" stroke="#1f2933" stroke-dasharray="4 2"/>
+<ellipse cx="1970.0" cy="1100.0" rx="79.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1970.0" y="1104.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1970.0 1100.0)">penalty_severity</text>
+<ellipse cx="1809.5" cy="1140.0" rx="75.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1809.5" y="1144.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1809.5 1140.0)">penalty_minutes</text>
+<ellipse cx="1900.0" cy="1320.0" rx="68.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1900.0" y="1324.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1900.0 1320.0)">official_name</text>
+<path d="M1861.312,1326.24h77.376" stroke="#1f2933" stroke-dasharray="none"/>
+<ellipse cx="1540.0" cy="1170.0" rx="68.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1540.0" y="1174.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1540.0 1170.0)">official_type</text>
+<ellipse cx="500.0" cy="410.0" rx="18.0" ry="18.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="500.0" y="415.1" font-weight="700" font-size="15.0" text-anchor="middle" transform="rotate(0 500.0 410.0)">d</text>
+<circle cx="440.0" cy="479.0" r="9" fill="white"/>
+<text x="440.0" y="485.12" font-weight="400" font-size="18.0" text-anchor="middle" transform="rotate(311 440.0 479.0)">⊂</text>
+<circle cx="560.0" cy="479.0" r="9" fill="white"/>
+<text x="560.0" y="485.12" font-weight="400" font-size="18.0" text-anchor="middle" transform="rotate(229 560.0 479.0)">⊂</text>
+<text x="564.25" y="333.74" font-weight="400" font-size="11.0" text-anchor="middle" transform="rotate(0 564.25 330.0)">on primary_position</text>
+<text x="1743.75" y="58.1" font-weight="700" font-size="15.0" text-anchor="middle" transform="rotate(0 1743.75 53.0)">COMP 3380 Group 3 — NHL Game Data ER/EER </text>
+<ellipse cx="953.0" cy="985.0" rx="50.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="953.0" y="989.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 953.0 985.0)">settled_in</text>
+<ellipse cx="1048.0" cy="1090.0" rx="46.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1048.0" y="1094.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1048.0 1090.0)">venue</text>
+<ellipse cx="1111.0" cy="1143.0" rx="57.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1111.0" y="1147.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1111.0 1143.0)">venue_link</text>
+<ellipse cx="1560.0" cy="390.0" rx="57.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1560.0" y="394.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1560.0 390.0)">team_stats</text>
+<ellipse cx="300.0" cy="740.0" rx="50.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="300.0" y="744.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 300.0 740.0)">ice_time</text>
+<ellipse cx="399.5" cy="960.0" rx="46.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="399.5" y="964.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 399.5 960.0)">scoring</text>
+<ellipse cx="640.0" cy="1070.0" rx="36.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="640.0" y="1074.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 640.0 1070.0)">play</text>
+<ellipse cx="880.0" cy="1270.0" rx="64.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="880.0" y="1274.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 880.0 1270.0)">goalie_stats</text>
+<ellipse cx="1070.0" cy="1420.0" rx="57.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1070.0" y="1424.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1070.0 1420.0)">save_stats</text>
+<ellipse cx="760.0" cy="1440.0" rx="57.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="760.0" y="1444.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 760.0 1440.0)">shot_stats</text>
+<ellipse cx="799.0" cy="734.0" rx="50.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="799.0" y="738.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 799.0 734.0)">decision</text>
+<ellipse cx="1389.5" cy="562.0" rx="32.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1389.5" y="566.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1389.5 562.0)">won</text>
+<ellipse cx="1434.5" cy="500.0" rx="32.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1434.5" y="504.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1434.5 500.0)">HoA</text>
+<ellipse cx="1358.0" cy="604.0" rx="57.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1358.0" y="608.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1358.0 604.0)">head_coach</text>
+<ellipse cx="1507.5" cy="552.0" rx="74.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1507.5" y="556.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1507.5 552.0)">start_rink_side</text>
+<ellipse cx="1491.5" cy="202.0" rx="39.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1491.5" y="206.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1491.5 202.0)">goals</text>
+<ellipse cx="1587.5" cy="191.0" rx="39.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1587.5" y="195.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1587.5 191.0)">shots</text>
+<ellipse cx="1677.0" cy="228.0" rx="36.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1677.0" y="232.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1677.0 228.0)">hits</text>
+<ellipse cx="1717.5" cy="266.0" rx="32.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1717.5" y="270.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1717.5 266.0)">pim</text>
+<ellipse cx="1754.0" cy="341.0" rx="106.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1754.0" y="345.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1754.0 341.0)">power_play_opportunities</text>
+<ellipse cx="1759.0" cy="383.0" rx="78.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1759.0" y="387.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1759.0 383.0)">power_play_goals</text>
+<ellipse cx="1756.5" cy="424.0" rx="102.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1756.5" y="428.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1756.5 424.0)">face_off_win_percentage</text>
+<ellipse cx="1732.5" cy="490.0" rx="53.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1732.5" y="494.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1732.5 490.0)">giveaways</text>
+<ellipse cx="1698.5" cy="533.0" rx="53.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1698.5" y="537.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1698.5 533.0)">takeaways</text>
+<ellipse cx="1640.5" cy="572.0" rx="46.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1640.5" y="576.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1640.5 572.0)">blocked</text>
+<ellipse cx="299.5" cy="870.0" rx="60.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="299.5" y="874.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 299.5 870.0)">time_on_ice</text>
+<ellipse cx="203.0" cy="826.0" rx="78.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="203.0" y="830.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 203.0 826.0)">even_time_on_ice</text>
+<ellipse cx="176.0" cy="699.0" rx="99.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="176.0" y="703.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 176.0 699.0)">power_play_time_on_ice</text>
+<ellipse cx="255.0" cy="617.0" rx="106.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="255.0" y="621.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 255.0 617.0)">short_handed_time_on_ice</text>
+<ellipse cx="474.5" cy="1089.0" rx="39.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="474.5" y="1093.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 474.5 1089.0)">goals</text>
+<ellipse cx="372.5" cy="1107.0" rx="46.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="372.5" y="1111.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 372.5 1107.0)">assists</text>
+<ellipse cx="291.0" cy="1064.0" rx="78.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="291.0" y="1068.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 291.0 1064.0)">power_play_goals</text>
+<ellipse cx="252.0" cy="991.0" rx="85.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="252.0" y="995.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 252.0 991.0)">power_play_assists</text>
+<ellipse cx="249.0" cy="949.0" rx="85.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="249.0" y="953.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 249.0 949.0)">short_handed_goals</text>
+<ellipse cx="432.0" cy="1147.0" rx="92.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="432.0" y="1151.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 432.0 1147.0)">short_handed_assists</text>
+<ellipse cx="809.5" cy="1070.0" rx="39.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="809.5" y="1074.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 809.5 1070.0)">shots</text>
+<ellipse cx="803.0" cy="1116.0" rx="36.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="803.0" y="1120.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 803.0 1116.0)">hits</text>
+<ellipse cx="784.0" cy="1160.0" rx="57.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="784.0" y="1164.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 784.0 1160.0)">plus_minus</text>
+<ellipse cx="734.5" cy="1210.0" rx="74.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="734.5" y="1214.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 734.5 1210.0)">penalty_minutes</text>
+<ellipse cx="575.5" cy="1227.0" rx="67.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="575.5" y="1231.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 575.5 1227.0)">face_off_wins</text>
+<ellipse cx="660.5" cy="1268.0" rx="67.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="660.5" y="1272.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 660.5 1268.0)">faceoff_taken</text>
+<ellipse cx="517.5" cy="1188.0" rx="53.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="517.5" y="1192.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 517.5 1188.0)">takeaways</text>
+<ellipse cx="522.5" cy="1045.0" rx="53.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="522.5" y="1049.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 522.5 1045.0)">giveaways</text>
+<ellipse cx="542.5" cy="999.0" rx="46.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="542.5" y="1003.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 542.5 999.0)">blocked</text>
+<ellipse cx="948.5" cy="1212.0" rx="60.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="948.5" y="1216.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 948.5 1212.0)">time_on_ice</text>
+<ellipse cx="934.5" cy="1365.0" rx="39.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="934.5" y="1369.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 934.5 1365.0)">goals</text>
+<ellipse cx="998.5" cy="1253.0" rx="46.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="998.5" y="1257.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 998.5 1253.0)">assists</text>
+<ellipse cx="987.5" cy="1292.0" rx="32.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="987.5" y="1296.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 987.5 1292.0)">pim</text>
+<ellipse cx="1148.5" cy="1462.0" rx="39.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1148.5" y="1466.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1148.5 1462.0)">saves</text>
+<ellipse cx="1109.0" cy="1500.0" rx="57.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1109.0" y="1504.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1109.0 1500.0)">even_saves</text>
+<ellipse cx="1021.0" cy="1540.0" rx="78.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1021.0" y="1544.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1021.0 1540.0)">power_play_saves</text>
+<ellipse cx="1220.0" cy="1420.0" rx="85.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="1220.0" y="1424.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 1220.0 1420.0)">short_handed_saves</text>
+<ellipse cx="804.5" cy="1517.0" rx="39.5" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="804.5" y="1521.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 804.5 1517.0)">shots</text>
+<ellipse cx="671.0" cy="1486.0" rx="85.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="671.0" y="1490.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 671.0 1486.0)">even_shots_against</text>
+<ellipse cx="647.0" cy="1398.0" rx="106.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="647.0" y="1402.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 647.0 1398.0)">power_play_shots_against</text>
+<ellipse cx="580.0" cy="1440.0" rx="113.0" ry="15.0" stroke="#1f2933" stroke-width="1" fill="#ffffff" />
+<text x="580.0" y="1444.08" font-weight="400" font-size="12.0" text-anchor="middle" transform="rotate(0 580.0 1440.0)">short_handed_shots_against</text>
+<circle cx="1139.6929129564103" cy="250.99408662113655" r="9" fill="white"/><text x="1139.6929129564103" y="255.99408662113655" font-size="15" font-weight="bold" text-anchor="middle">1</text>
+<circle cx="1140.217291421214" cy="768.7645542659831" r="9" fill="white"/><text x="1140.217291421214" y="773.7645542659831" font-size="15" font-weight="bold" text-anchor="middle">N</text>
+<circle cx="1188.8746849691051" cy="252.9819467101318" r="9" fill="white"/><text x="1188.8746849691051" y="257.9819467101318" font-size="15" font-weight="bold" text-anchor="middle">1</text>
+<circle cx="1189.051392321359" cy="767.0160734800846" r="9" fill="white"/><text x="1189.051392321359" y="772.0160734800846" font-size="15" font-weight="bold" text-anchor="middle">N</text>
+<circle cx="1248.323247439286" cy="251.75292024727642" r="9" fill="white"/><text x="1248.323247439286" y="256.7529202472764" font-size="15" font-weight="bold" text-anchor="middle">M</text>
+<circle cx="1243.1705860065165" cy="768.2186347564184" r="9" fill="white"/><text x="1243.1705860065165" y="773.2186347564184" font-size="15" font-weight="bold" text-anchor="middle">N</text>
+<circle cx="602.9543973638713" cy="255.88310842079264" r="9" fill="white"/><text x="602.9543973638713" y="260.8831084207926" font-size="15" font-weight="bold" text-anchor="middle">M</text>
+<circle cx="1023.1079841141955" cy="219.79868460688328" r="9" fill="white"/><text x="1023.1079841141955" y="224.79868460688328" font-size="15" font-weight="bold" text-anchor="middle">1</text>
+<circle cx="1083.1592069707285" cy="769.6268720801326" r="9" fill="white"/><text x="1083.1592069707285" y="774.6268720801326" font-size="15" font-weight="bold" text-anchor="middle">N</text>
+<circle cx="422.0711177354022" cy="602.7727038540804" r="9" fill="white"/><text x="422.0711177354022" y="607.7727038540804" font-size="15" font-weight="bold" text-anchor="middle">M</text>
+<circle cx="1049.6411715818322" cy="244.20164972867897" r="9" fill="white"/><text x="1049.6411715818322" y="249.20164972867897" font-size="15" font-weight="bold" text-anchor="middle">1</text>
+<circle cx="1052.0472032433847" cy="813.3748373978713" r="9" fill="white"/><text x="1052.0472032433847" y="818.3748373978713" font-size="15" font-weight="bold" text-anchor="middle">N</text>
+<circle cx="710.4902613689529" cy="596.5864824404332" r="9" fill="white"/><text x="710.4902613689529" y="601.5864824404332" font-size="15" font-weight="bold" text-anchor="middle">M</text>
+<circle cx="1095.6923228722358" cy="249.03268303690461" r="9" fill="white"/><text x="1095.6923228722358" y="254.03268303690461" font-size="15" font-weight="bold" text-anchor="middle">1</text>
+<circle cx="1094.9560386520025" cy="782.4780193260011" r="9" fill="white"/><text x="1094.9560386520025" y="787.4780193260011" font-size="15" font-weight="bold" text-anchor="middle">N</text>
+<circle cx="1647.0" cy="760.0" r="9" fill="white"/><text x="1647.0" y="765.0" font-size="15" font-weight="bold" text-anchor="middle">N</text>
+<circle cx="1307.2268444554545" cy="801.4655573306909" r="9" fill="white"/><text x="1307.2268444554545" y="806.4655573306909" font-size="15" font-weight="bold" text-anchor="middle">1</text>
+<circle cx="1687.0" cy="1050.0" r="9" fill="white"/><text x="1687.0" y="1055.0" font-size="15" font-weight="bold" text-anchor="middle">N</text>
+<circle cx="1286.4742305372754" cy="862.9682337148631" r="9" fill="white"/><text x="1286.4742305372754" y="867.9682337148631" font-size="15" font-weight="bold" text-anchor="middle">1</text>
+<circle cx="1600.3025945473066" cy="1304.7617335721561" r="9" fill="white"/><text x="1600.3025945473066" y="1309.7617335721561" font-size="15" font-weight="bold" text-anchor="middle">M</text>
+<circle cx="1246.5864824404332" cy="870.4902613689529" r="9" fill="white"/><text x="1246.5864824404332" y="875.4902613689529" font-size="15" font-weight="bold" text-anchor="middle">N</text>
+</svg>
