@@ -42,7 +42,33 @@ Additional features include:
 - Viewable SQL statements
 - Browser-based SQL execution
 - GitHub Pages compatibility
-  
+
+## Database design
+
+### Relational database overview
+
+The database has 10 tables. Each game has a home team and an away team. The `PLAYS_IN` table stores one row per team per game, including shots, goals and penalty minutes.
+
+![Overview of Rinkside’s 10 tables and their main relationships](assets/nhl-overview.svg)
+
+### Enhanced entity–relationship diagram
+
+The EER model shows how players specialize into skaters and goalies. It also models goals and penalties as weak entities. An event number identifies a goal or penalty within a particular game, so its key includes the game ID.
+
+<details>
+<summary><strong>Expand the full EER diagram</strong></summary>
+
+![NHL EER diagram showing entities, attributes, relationship cardinalities and player specialization](assets/nhl-eer.png)
+
+</details>
+
+[View the full-resolution diagram](assets/nhl-eer.svg) · [Open the editable Draw.io source](assets/nhl-eer.drawio)
+
+### Normalization
+
+A player can appear in hundreds of games. Storing their name and birth date in every game record would make a single correction easy to miss. Instead, `PLAYER` stores those details once. The `SKATED_IN` and `GOALTENDED_IN` tables reference the player by ID and store statistics for each appearance.
+
+This separation also lets us add a player before their first game or remove an incorrect appearance without losing the player’s profile.
 ## Contributors
 
 | Contributor | Contributions |
